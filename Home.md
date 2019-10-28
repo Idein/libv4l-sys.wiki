@@ -1,6 +1,5 @@
-Welcome to the libv4l-sys wiki!
 
-## Release Sequence
+## リリース手順
 
 1. Read [official document](https://doc.rust-lang.org/cargo/reference/publishing.html)
 1. Put your API token to `~/.cargo/credentials`
