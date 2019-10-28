@@ -13,7 +13,7 @@ Welcome to the libv4l-sys wiki!
     1. `cargo build` (updating `Cargo.lock`)
 1. Check test passing
     ```
-    $ cargo build
+    $ cargo build --examples
     $ cargo doc
     $ cargo test
     ```
