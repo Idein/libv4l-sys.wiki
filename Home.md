@@ -55,9 +55,9 @@
     ```
     new-libv4l-sys$ cargo publish
     ```
-1. Publish tag
+1. Publish the new tag
     ```
-    $ git push origin vX.Y.Z
+    new-libv4l-sys$ git push origin vX.Y.Z
     ```
 1. :tada:
 
