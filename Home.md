@@ -3,6 +3,13 @@
 
 1. Read [official document](https://doc.rust-lang.org/cargo/reference/publishing.html)
 1. Put your API token to `~/.cargo/credentials`
+1. Check owners of crate
+    ```
+    $ cargo owner --list
+        Updating crates.io index
+    eldesh (eldesh)
+    github:idein:engineers (Engineers)
+    ```
 1. Make a release branch
     ```
     $ git checkout -b release/x.y.z
@@ -47,6 +54,10 @@
 1. Publish (at new working dir)
     ```
     new-libv4l-sys$ cargo publish
+    ```
+1. Publish tag
+    ```
+    $ git push origin vX.Y.Z
     ```
 1. :tada:
 
